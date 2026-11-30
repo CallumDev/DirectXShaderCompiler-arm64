@@ -8,7 +8,7 @@ mkdir -p build/
 mkdir -p output/
 INSTALL_DIR="$SCRIPT_DIR/output"
 cd build/
-#git clone --recursive https://github.com/microsoft/DirectXShaderCompiler -b "$REFERENCE"
+git clone --recursive https://github.com/microsoft/DirectXShaderCompiler -b "$REFERENCE"
 cd DirectXShaderCompiler
 mkdir -p obj
 cd obj
